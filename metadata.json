@@ -1,0 +1,6 @@
+{
+  "name": "VietinBank - Trợ lý Giao dịch Tại Quầy",
+  "description": "Ứng dụng web tương tác hỗ trợ khách hàng tại quầy giao dịch VietinBank: giải đáp thắc mắc, tải iPay, tính lãi tiền gửi, lịch trả nợ vay, sản phẩm nổi bật, điểm giao dịch và mini game nhận quà.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
